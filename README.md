@@ -1,2 +1,2 @@
-# Sankhya_Internship
-Marketing data analysis
+# Internship at Sankhya Analytics
+Marketing data analysis on FMCG company.
